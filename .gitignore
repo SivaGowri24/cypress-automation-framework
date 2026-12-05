@@ -1,17 +1,5 @@
-# Dependencies
 node_modules/
-
-# Reports
 reports/
-
-# Cypress artifacts
 cypress/screenshots/
 cypress/videos/
 cypress/downloads/
-
-# Logs
-npm-debug.log*
-
-# Environment files
-.env
-.env.local
